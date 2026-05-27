@@ -1,0 +1,13 @@
+{
+  "name": "mongoose-crud-clean",
+  "version": "1.0.0",
+  "description": "Mongoose CRUD operations Insert Update Delete Fetch",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "mongoose": "^8.0.0",
+    "dotenv": "^16.0.0"
+  }
+}
